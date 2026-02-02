@@ -1,1 +1,1 @@
-aadmin,rfg,2026-07-06
+aadmin,rfg,2026-07-06,localhost-aarch64-u0_a188
